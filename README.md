@@ -1,0 +1,18 @@
+# Thực hành 23/03/2026:
+
+**Thông tin sinh viên:**
+* **Họ và tên:** Trần Minh Quân
+* **Mã sinh viên:** 23810310334
+* **Lớp:** D18CNPM5
+
+## Kết quả 
+Hình ảnh kết quả:
+
+![app](./assets/app0.jpg)
+![app](./assets/app1.jpg)
+![app](./assets/app2.jpg)
+![app](./assets/app3.jpg)
+![app](./assets/app4.jpg)
+![app](./assets/app5.jpg)
+![app](./assets/app6.jpg)
+![app](./assets/app7.jpg)
